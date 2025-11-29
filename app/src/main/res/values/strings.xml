@@ -1,0 +1,981 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Login screen -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to consult your doctor or manage your patients.</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button_text">Sign in</string>
+    <string name="login_signup_hint">Dont have an account? Sign up</string>
+
+    <!-- Validation errors -->
+    <string name="login_error_required_email">Email is required</string>
+    <string name="login_error_invalid_email">Enter a valid email</string>
+    <string name="login_error_required_password">Password is required</string>
+    <string name="login_error_short_password">Password must be at least 6 characters</string>
+    <string name="home_next_appointment">Next appointment</string>
+    <string name="home_next_appointment_none">No upcoming appointments</string>
+
+    <!-- Network / backend errors -->
+    <string name="login_error_network">Network error. Please check your connection.</string>
+    <string name="login_error_invalid_credentials">Invalid email or password.</string>
+    <string name="login_error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Success -->
+    <string name="login_success">Signed in successfully</string>
+
+    <!-- Auth gate -->
+    <string name="auth_gate_message">Checking your session...</string>
+
+    <!-- Home screen main texts (old placeholder, kept for reference but no longer used in UI) -->
+    <string name="home_title">Welcome to Docs</string>
+    <string name="home_subtitle">You are signed in. This is your home screen placeholder.</string>
+    <string name="home_logout_button">Log out</string>
+
+    <!-- Home greetings -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+
+    <!-- Home header / drawer -->
+    <string name="home_header_title">Home</string>
+    <string name="home_drawer_content_description">Open navigation menu</string>
+    <string name="home_drawer_user_name_placeholder"></string>
+    <string name="home_drawer_user_role_placeholder"></string>
+    <string name="home_drawer_email_placeholder"></string>
+    <string name="home_drawer_profile">Profile</string>
+    <string name="home_drawer_settings">Settings</string>
+    <string name="home_drawer_logout">Log out</string>
+
+    <!-- Home highlight card -->
+    <string name="home_highlight_title">Today at a glance</string>
+    <string name="home_highlight_subtitle">When data is connected, you will see upcoming appointments and quick stats here.</string>
+
+    <!-- Home stats labels -->
+    <string name="home_stats_today_label">Today</string>
+    <string name="home_stats_week_label">This week</string>
+    <string name="home_stats_patients_label">Patients</string>
+
+    <!-- Quick actions -->
+    <string name="home_quick_actions_title">Quick actions</string>
+    <string name="home_quick_book">Book visit</string>
+    <string name="home_quick_messages">Messages</string>
+    <string name="home_quick_reports">Reports</string>
+
+    <!-- Bottom bar labels -->
+    <string name="home_bottom_home">Home</string>
+    <string name="home_bottom_appointments">Appointments</string>
+    <string name="home_bottom_messages">Messages</string>
+    <string name="home_bottom_more">More</string>
+
+    <!-- Profile: generic -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_section_account">Account</string>
+    <string name="profile_account_created_label">Member since</string>
+    <string name="profile_account_status_label">Status</string>
+    <string name="profile_account_created_placeholder">–</string>
+    <string name="profile_account_status_placeholder">Active</string>
+    <string name="profile_phone_placeholder">No phone number</string>
+
+    <!-- Profile: role labels -->
+    <string name="profile_role_doctor">Doctor</string>
+    <string name="profile_role_patient">Patient</string>
+    <string name="profile_role_admin">Admin</string>
+    <string name="profile_role_unknown">User</string>
+
+    <!-- Profile: errors -->
+    <string name="profile_error_generic">Could not load your profile. Please try again.</string>
+    <string name="profile_error_not_authenticated">Your session expired. Please sign in again.</string>
+
+    <!-- Profile: role-specific section titles -->
+    <string name="profile_section_doctor">Doctor profile</string>
+    <string name="profile_section_doctor_hint">Your specialties, clinic, consultation fees and availability will appear here.</string>
+    <string name="profile_section_patient">Patient profile</string>
+    <string name="profile_section_patient_hint">Your medical profile (blood type, allergies, lifestyle) will appear here.</string>
+
+    <!-- Profile: doctor summary helpers -->
+    <string name="profile_doctor_years_exp_suffix">years experience</string>
+    <string name="profile_doctor_accepting_new">Accepting new patients</string>
+    <string name="profile_doctor_teleconsultation">Teleconsultation available</string>
+
+    <!-- Profile: patient summary helpers -->
+    <string name="profile_patient_blood_type_prefix">Blood type %1$s</string>
+    <string name="profile_patient_height_weight">%1$d cm · %2$d kg</string>
+    <string name="profile_patient_smoker_yes">Smoker</string>
+    <string name="profile_patient_smoker_no">Non-smoker</string>
+
+    <!-- Profile -->
+
+    <string name="profile_section_doctor_title">Doctor details</string>
+    <string name="profile_section_patient_title">Patient details</string>
+
+    <string name="profile_doctor_experience_format">%1$d years of experience</string>
+    <string name="profile_doctor_fee_format">Consultation: %1$s</string>
+    <string name="profile_doctor_reg_format">Registration: %1$s</string>
+
+    <string name="profile_patient_height_weight_format">%1$d cm • %2$d kg</string>
+    <string name="profile_patient_height_only_format">%1$d cm</string>
+    <string name="profile_patient_weight_only_format">%1$d kg</string>
+
+    <string name="profile_flag_accepts_new">Accepting new patients</string>
+    <string name="profile_flag_teleconsultation">Teleconsultation available</string>
+    <string name="profile_flag_smoker">Smoker</string>
+    <string name="profile_flag_alcohol">Alcohol use</string>
+    <string name="profile_flags_none">No extra details</string>
+
+    <!-- Profile error messages -->
+    <string name="profile_error_network">Network error. Please check your connection.</string>
+    <string name="profile_error_unauthorized">Your session has expired. Please sign in again.</string>
+
+    <!-- Onboarding: patient first login -->
+    <string name="onboarding_patient_title">Complete your health profile</string>
+    <string name="onboarding_patient_subtitle">Just a few details to help your doctors take better care of you.</string>
+
+    <string name="onboarding_patient_dob_hint">Date of birth</string>
+    <string name="onboarding_patient_gender_hint">Gender</string>
+    <string name="onboarding_patient_blood_hint">Blood type</string>
+    <string name="onboarding_patient_height_hint">Height</string>
+    <string name="onboarding_patient_weight_hint">Weight</string>
+    <string name="onboarding_patient_height_suffix">cm</string>
+    <string name="onboarding_patient_weight_suffix">kg</string>
+    <string name="onboarding_patient_address_hint">Address</string>
+    <string name="onboarding_patient_city_hint">City</string>
+    <string name="onboarding_patient_country_hint">Country</string>
+    <string name="onboarding_patient_marital_hint">Marital status</string>
+    <string name="onboarding_patient_lifestyle_label">Lifestyle</string>
+    <string name="onboarding_patient_smoker_label">Smoker</string>
+    <string name="onboarding_patient_alcohol_label">Alcohol use</string>
+    <string name="onboarding_patient_notes_hint">Anything else your doctor should know? (optional)</string>
+
+    <string name="onboarding_patient_hint_later">You can update these details later from your profile.</string>
+    <string name="onboarding_patient_button_complete">Save and continue</string>
+
+    <string name="onboarding_patient_success">Profile completed. Welcome!</string>
+    <string name="onboarding_patient_error_network">Network error. Please check your connection.</string>
+    <string name="onboarding_patient_error_generic">Could not save your profile. Please try again.</string>
+    <string name="onboarding_patient_error_dob_format">Use format YYYY-MM-DD for date of birth.</string>
+    <string name="onboarding_patient_error_not_authenticated">Your session has expired. Please sign in again.</string>
+    <!-- Patient onboarding validation -->
+    <string name="onboarding_patient_error_dob_required">Date of birth is required</string>
+    <string name="onboarding_patient_error_gender_required">Gender is required</string>
+    <string name="onboarding_patient_error_blood_required">Blood type is required</string>
+    <string name="onboarding_patient_error_height_required">Height is required</string>
+    <string name="onboarding_patient_error_height_format">Enter a valid height (in cm)</string>
+    <string name="onboarding_patient_error_weight_required">Weight is required</string>
+    <string name="onboarding_patient_error_weight_format">Enter a valid weight (in kg)</string>
+    <string name="onboarding_patient_error_required_all">
+        Please fill in all required fields to continue.
+    </string>
+
+    <!-- Bottom bar labels (role-specific) -->
+    <string name="home_bottom_calendar">Calendar</string>
+    <string name="home_bottom_patients">Patients</string>
+    <string name="home_bottom_office">Office</string>
+    <string name="home_bottom_medications">Medications</string>
+    <string name="home_bottom_history">History</string>
+
+    <!-- Onboarding hard validation -->
+    <string name="onboarding_patient_error_address_required">Address is required</string>
+    <string name="onboarding_patient_error_city_required">City is required</string>
+    <string name="onboarding_patient_error_country_required">Country is required</string>
+    <string name="onboarding_patient_error_marital_required">Marital status is required</string>
+    <string name="onboarding_patient_step_label">Step 1 · Your profile</string>
+    <string name="onboarding_patient_section_basic">Basic information</string>
+    <string name="onboarding_patient_section_contact">Contact &amp; location</string>
+
+    <string name="onboarding_patient_button_skip">Skip for now</string>
+    <string name="onboarding_patient_skip_toast">You can complete your medical profile later from your Profile.</string>
+
+    <!-- Doctor onboarding: practice setup -->
+    <string name="doctor_onboarding_practice_title">Set up your practice</string>
+    <string name="doctor_onboarding_practice_subtitle">Choose your specialty and the services you provide.</string>
+    <string name="doctor_onboarding_practice_step">Step 1 of 2</string>
+    <string name="doctor_onboarding_select_specialty_label">Select your specialty</string>
+    <string name="doctor_onboarding_select_acts_label">Select the acts you perform</string>
+    <string name="doctor_onboarding_practice_button_continue">Continue</string>
+    <string name="doctor_onboarding_practice_loading_specialties">Loading specialties...</string>
+    <string name="doctor_onboarding_practice_loading_acts">Loading acts...</string>
+    <string name="doctor_onboarding_practice_error_load">Could not load data. Please try again.</string>
+    <string name="doctor_onboarding_practice_error_no_selection">Please select a specialty and at least one act.</string>
+    <string name="doctor_onboarding_practice_success">Practice setup saved.</string>
+
+    <!-- Doctor onboarding: profile -->
+    <string name="doctor_onboarding_profile_title">Complete your profile</string>
+    <string name="doctor_onboarding_profile_subtitle">Add more details about your clinic and experience.</string>
+    <string name="doctor_onboarding_profile_step">Step 2 of 2</string>
+    <string name="doctor_onboarding_bio_hint">Short bio</string>
+    <string name="doctor_onboarding_experience_hint">Years of experience</string>
+    <string name="doctor_onboarding_clinic_address_hint">Clinic address</string>
+    <string name="doctor_onboarding_city_hint">City</string>
+    <string name="doctor_onboarding_country_hint">Country</string>
+    <string name="doctor_onboarding_reg_hint">Medical registration number</string>
+    <string name="doctor_onboarding_fee_hint">Consultation fee</string>
+    <string name="doctor_onboarding_max_daily_hint">Max daily appointments</string>
+    <string name="doctor_onboarding_avg_duration_hint">Average consultation duration (min)</string>
+    <string name="doctor_onboarding_accepts_new">Accepting new patients</string>
+    <string name="doctor_onboarding_teleconsultation">Teleconsultation available</string>
+    <string name="doctor_onboarding_profile_button_save">Save and continue</string>
+    <string name="doctor_onboarding_profile_button_skip">Skip for now</string>
+    <string name="doctor_onboarding_profile_success">Profile updated. You are all set!</string>
+    <string name="doctor_onboarding_profile_error_generic">Could not save profile. Please try again.</string>
+    <string name="doctor_onboarding_profile_error_network">Network error. Please check your connection.</string>
+
+    <string name="doctor_setup_title">Set up your practice</string>
+    <string name="doctor_setup_subtitle">Choose your main specialty and the services you offer. You can adjust these later in your profile.</string>
+
+    <string name="doctor_setup_specialty_hint">Main specialty</string>
+
+    <string name="doctor_setup_acts_label">Services &amp; acts you perform</string>
+    <string name="doctor_setup_acts_helper">Select one or more acts that you regularly perform. This helps patients understand what you offer.</string>
+    <string name="doctor_setup_acts_empty_default">Select a specialty first to see available acts.</string>
+
+    <string name="doctor_setup_button_continue">Continue</string>
+
+    <!-- Patient / Doctor shared patient-fields (new keys only) -->
+    <string name="onboarding_patient_dob_placeholder">YYYY-MM-DD</string>
+    <string name="onboarding_patient_blood_type_hint">Blood type (e.g. O+)</string>
+    <string name="onboarding_patient_height_placeholder">cm</string>
+    <string name="onboarding_patient_weight_placeholder">kg</string>
+    <string name="onboarding_patient_marital_status_hint">Marital status</string>
+    <string name="onboarding_patient_smoker">Smoker</string>
+    <string name="onboarding_patient_alcohol">Alcohol use</string>
+
+    <!-- Profile edit feature (DOCTOR/general) -->
+    <string name="profile_edit_title">Edit profile</string>
+    <string name="profile_edit_subtitle">Update your information so it stays accurate and helpful.</string>
+    <string name="profile_edit_name_hint">Full name</string>
+    <string name="profile_edit_phone_hint">Phone</string>
+    <string name="profile_edit_bio_hint">Short bio</string>
+    <string name="profile_edit_clinic_address_hint">Clinic or address</string>
+    <string name="profile_edit_city_hint">City</string>
+    <string name="profile_edit_country_hint">Country</string>
+    <string name="profile_edit_fee_hint">Consultation fee</string>
+    <string name="profile_edit_save">Save changes</string>
+    <string name="profile_edit_cancel">Cancel</string>
+    <string name="profile_edit_saved_toast">Profile changes saved.</string>
+    <string name="profile_edit_back_content_description">Back to profile</string>
+
+    <!-- Profile edit feature (PATIENT) -->
+    <string name="profile_patient_edit_title">Edit medical profile</string>
+    <string name="profile_patient_edit_subtitle">Update your health details and lifestyle information.</string>
+
+    <!-- NEW: used by EditPatientProfileFragment when feature is not implemented -->
+    <string name="profile_edit_patient_not_implemented">
+        Editing patient profile is not yet implemented.
+    </string>
+
+    <!-- ==== EXTRA STRINGS USED BY PROFILE FRAGMENTS & EDIT SCREENS ==== -->
+
+    <!-- Generic profile loading/saving states -->
+    <string name="profile_error_loading">Could not load your profile. Please try again.</string>
+    <string name="profile_error_invalid_email">Please enter a valid email address.</string>
+    <string name="profile_saved">Profile saved successfully.</string>
+    <string name="profile_error_saving">Could not save your profile. Please try again.</string>
+
+    <!-- Role / unknown role -->
+    <string name="profile_error_unknown_role">Your role is not supported in this version of the app.</string>
+
+    <!-- Doctor display helpers -->
+    <string name="profile_doctor_name_format">%1$s</string>
+    <string name="profile_flag_not_accepts_new">Not accepting new patients</string>
+    <string name="profile_flag_no_teleconsultation">No teleconsultation</string>
+
+    <!-- Patient display helpers -->
+    <string name="profile_patient_blood_type_format">Blood type %1$s</string>
+
+    <!-- Validation errors -->
+    <string name="profile_error_invalid_fee">Enter a valid consultation fee.</string>
+    <string name="profile_error_invalid_height">Enter a valid height (in cm).</string>
+    <string name="profile_error_invalid_weight">Enter a valid weight (in kg).</string>
+
+    <!-- Patient lifestyle flags -->
+    <string name="profile_patient_alcohol_yes">Alcohol use</string>
+    <string name="profile_patient_alcohol_no">No alcohol use</string>
+    <string name="profile_flag_no_alcohol">No alcohol use</string>
+
+    <!-- Signup screen -->
+    <string name="signup_title">Create account</string>
+    <string name="signup_subtitle">Join as a doctor or patient to manage appointments and records.</string>
+    <string name="signup_firstname_hint">First name</string>
+    <string name="signup_lastname_hint">Last name</string>
+    <string name="signup_email_hint">Email</string>
+    <string name="signup_phone_hint_optional">Phone (optional)</string>
+    <string name="signup_password_hint">Password</string>
+    <string name="signup_confirm_password_hint">Confirm password</string>
+    <string name="signup_role_label">I am a</string>
+    <string name="signup_role_doctor">Doctor</string>
+    <string name="signup_role_patient">Patient</string>
+    <string name="signup_button_text">Create account</string>
+    <string name="signup_back_to_login">Already have an account? Sign in</string>
+
+    <!-- Base info / user account -->
+    <string name="user_base_info_button_edit">Edit base information</string>
+    <string name="profile_base_info_button">Base information</string>
+    <string name="user_base_info_title">Base information</string>
+    <string name="user_base_info_edit_title">Edit base information</string>
+
+    <!-- Base info edit hints -->
+    <string name="user_base_edit_firstname_hint">First name</string>
+    <string name="user_base_edit_lastname_hint">Last name</string>
+    <string name="user_base_edit_email_hint">Email</string>
+    <string name="user_base_edit_phone_hint">Phone</string>
+
+    <!-- ===== NEW: Patient home search UI ===== -->
+    <string name="home_patient_title">Find a doctor</string>
+    <string name="home_patient_subtitle">Search by name or specialty.</string>
+    <string name="home_patient_search_hint">Search doctors by name or specialty</string>
+    <string name="home_patient_search_empty_idle">Start typing to search for a doctor.</string>
+    <string name="home_patient_search_empty_results">No doctors match your search.</string>
+    <string name="home_patient_doctor_title_format">%1$s · %2$s</string>
+    <string name="home_patient_doctor_click_toast">Doctor %1$s selected.</string>
+    <!-- Patient home / doctor search -->
+    <string name="home_patient_search_empty_subtitle">You can search by name, specialty or city.</string>
+    <string name="home_patient_search_no_results">No doctors match your search.</string>
+    <string name="home_patient_search_error_generic">Could not load doctors. Please try again.</string>
+    <!-- Home gate (role-based routing) -->
+    <string name="home_gate_loading_message">Preparing your home...</string>
+
+    <!-- Doctor public profile (doctor landing) -->
+    <string name="doctor_public_error_generic">
+        Could not load doctor details. Please try again.
+    </string>
+
+    <string name="doctor_public_about_title">About</string>
+
+    <string name="doctor_public_clinic_title">Clinic &amp; location</string>
+
+    <string name="doctor_public_acts_title">Services &amp; acts</string>
+
+    <string name="doctor_public_acts_empty">
+        This doctor has not listed any acts yet.
+    </string>
+    <!-- Doctor public profile: errors & placeholders -->
+    <string name="doctor_public_error_missing_id">
+        Missing doctor id. Please try again from the search screen.
+    </string>
+
+    <string name="doctor_public_bio_placeholder">
+        This doctor has not added a bio yet.
+    </string>
+    <string name="doctor_public_title">Doctor</string>
+
+    <string name="doctor_public_clinic_address_placeholder">
+        Clinic address not provided.
+    </string>
+
+    <!-- Doctor public profile: status flags -->
+    <string name="doctor_public_flag_accepts_new">Accepting new patients</string>
+    <string name="doctor_public_flag_not_accepting">Not accepting new patients</string>
+    <string name="doctor_public_flag_teleconsultation">Teleconsultation available</string>
+    <string name="doctor_public_flag_no_teleconsultation">No teleconsultation</string>
+
+    <!-- Doctor public profile: placeholders & CTAs -->
+    <string name="doctor_public_name_placeholder">Dr. Placeholder</string>
+    <string name="doctor_public_specialty_placeholder">Specialty</string>
+    <string name="doctor_public_location_placeholder">City, Country</string>
+    <string name="doctor_public_fee_placeholder">Consultation fee</string>
+    <string name="doctor_public_experience_placeholder">Experience</string>
+
+    <string name="doctor_public_cta_book">Book appointment</string>
+    <string name="doctor_public_cta_message">Send message</string>
+    <!-- Patient home: My indicators button -->
+    <string name="home_patient_my_indicators">My indicators</string>
+
+    <!-- Indicators screen -->
+    <string name="indicators_title">My indicators</string>
+    <string name="indicators_last_updated_prefix">Last updated: %1$s</string>
+    <string name="indicators_last_updated_unknown">Last updated: –</string>
+    <string name="indicators_empty_state">
+        You have not recorded any indicators yet.
+    </string>
+    <string name="indicators_error_generic">
+        Could not load your indicators. Please try again.
+    </string>
+    <string name="home_patient_button_indicators">My indicators</string>
+
+    <!-- Indicators item placeholders -->
+    <string name="indicators_item_name_placeholder">Indicator</string>
+    <string name="indicators_item_value_placeholder">–</string>
+    <string name="indicators_item_measured_at_unknown">Time unknown</string>
+    <!-- Patient indicators -->
+    <!-- My indicators: add dialog -->
+    <string name="patient_indicators_add_dialog_title">Add indicator</string>
+    <string name="patient_indicators_add_dialog_type_label">Type</string>
+    <string name="patient_indicators_add_dialog_value_label">Value</string>
+    <string name="patient_indicators_add_dialog_value_hint">Enter numeric value</string>
+    <string name="patient_indicators_add_dialog_note_label">Note</string>
+    <string name="patient_indicators_add_dialog_note_hint">Optional comment</string>
+    <string name="patient_indicators_add_dialog_save">Save</string>
+    <string name="patient_indicators_delete_confirm_title">Delete indicator</string>
+    <string name="patient_indicators_delete_confirm_message">
+    Are you sure you want to delete this measurement?
+</string>
+    <string name="patient_indicators_delete_error_missing_id">
+    Cannot delete this indicator (missing id).
+</string>
+
+    <string name="patient_indicators_add_value_required">Please enter a value.</string>
+    <string name="patient_indicators_add_value_invalid">Invalid number.</string>
+    <string name="patient_indicators_types_not_loaded">Indicator types are not loaded yet. Please try again.</string>
+    <string name="patient_indicators_add_success">Indicator saved.</string>
+    <!-- Patient indicators - add dialog labels / hints -->    <!-- Patient indicators - add dialog labels / hints -->
+    <string name="patient_indicators_add_type_label">Indicator type</string>
+    <string name="patient_indicators_add_value_label">Value</string>
+    <string name="patient_indicators_add_value_hint_generic">Enter value</string>
+    <string name="patient_indicators_add_value_hint_with_unit">Enter value (%1$s)</string>
+    <string name="patient_indicators_add_note_label">Note (optional)</string>
+    <string name="patient_indicators_add_note_hint">
+        Optional comment, e.g. fasting, after exercise...
+    </string>
+
+    <string name="patient_indicators_last_updated">Last updated: %1$s</string>
+    <string name="patient_indicators_error_generic">
+        Could not load your indicators. Please try again.
+    </string>
+    <string name="patient_home_my_indicators">My indicators</string>
+
+    <!-- My indicators screen -->
+    <string name="patient_indicators_title">My indicators</string>
+    <string name="patient_indicators_filter_label">Indicator</string>
+    <string name="patient_indicators_filter_all">All</string>
+    <string name="patient_indicators_empty">
+        No indicators yet. When you record measurements, they will appear here.
+    </string>
+    <string name="patient_indicators_add_button">Add indicator</string>
+    <string name="patient_indicators_add_not_implemented">
+        Adding indicators is not implemented yet.
+    </string>
+    <!-- Doctor: patients list -->
+    <string name="doctor_patients_title">My patients</string>
+    <string name="doctor_patients_subtitle">Patients who are currently linked to your practice.</string>
+    <string name="doctor_patients_empty">You do not have any linked patients yet.</string>
+    <string name="doctor_patients_error_generic">Could not load patients. Please try again.</string>
+    <string name="doctor_patients_cta_view_all">View all patients</string>
+    <string name="patient_public_title">Patient</string>
+    <string name="patient_public_error_missing_id">Missing patient id. Please try again.</string>
+    <string name="patient_public_error_generic">Could not load patient details. Please try again.</string>
+    <string name="patient_public_info_placeholder">Patient information will appear here.</string>
+    <string name="patient_public_indicators_empty">No indicators available for this patient.</string>
+    <!-- Patient public profile (doctor view) -->
+    <string name="patient_public_info_title">Patient information</string>
+    <string name="patient_public_indicators_title">Indicators</string>
+    <string name="patient_public_medications_error_generic">
+    Could not load medications. Please try again.
+</string>
+
+
+    <!-- Medication line formatting -->
+    <string name="patient_medication_name_placeholder">Medication</string>
+    <string name="patient_medication_times_per_day_format">%1$d times/day</string>
+    <string name="patient_medication_dates_range_format">From %1$s to %2$s</string>
+    <string name="patient_medication_dates_from_format">From %1$s</string>
+    <string name="patient_medication_dates_until_format">Until %1$s</string>
+    <plurals name="patient_prescription_medications_count">
+        <item quantity="one">medication</item>
+        <item quantity="other">medications</item>
+    </plurals>
+    <string name="patient_prescription_status_until">until %1$s</string>
+    <string name="patient_public_medications_hint">
+        Long-press a prescription to remove it.
+    </string>
+
+    <!-- Delete confirmation dialog -->
+    <string name="patient_prescription_delete_title">Remove prescription</string>
+    <string name="patient_prescription_delete_message">
+        Do you want to remove this prescription for this patient?
+    </string>
+    <string name="medications_delete_action">Delete</string>
+    <string name="medications_cancel_action">Cancel</string>
+
+    <!-- Delete result toasts -->
+    <string name="patient_prescription_delete_success">Prescription removed.</string>
+    <string name="patient_prescription_delete_error">
+        Unable to remove prescription. Please try again.
+    </string>
+    <!-- Patient public profile – medications section -->
+    <string name="patient_public_add_prescription_button">Add prescription</string>
+
+    <!-- Doctor: add prescription dialog -->
+    <string name="medications_add_title">New prescription</string>
+    <string name="medications_add_medication_label">Medication</string>
+    <string name="medications_add_dosage_label">Dosage</string>
+    <string name="medications_add_dosage_hint">e.g. 1 tablet</string>
+    <string name="medications_add_times_per_day_label">Times per day</string>
+    <string name="medications_add_times_per_day_hint">e.g. 3</string>
+    <string name="medications_add_instructions_label">Instructions</string>
+    <string name="medications_add_instructions_hint">e.g. After meals, with water</string>
+    <string name="medications_add_note_label">Doctor note (optional)</string>
+    <string name="medications_add_note_hint">Additional context for this treatment</string>
+
+    <!-- Doctor: add prescription errors / messages -->
+    <string name="medications_save_action">Save</string>
+    <string name="medications_add_unknown_name">Unnamed medication</string>
+    <string name="medications_add_error_no_medications">No medications available. Please contact admin.</string>
+    <string name="medications_add_error_load_medications">Unable to load medications. Please try again.</string>
+    <string name="medications_add_error_required_fields">Please fill dosage and times per day with valid values.</string>
+    <string name="medications_add_success">Prescription created.</string>
+    <string name="medications_add_error_generic">Could not create prescription. Please try again.</string>
+
+    <!-- Patient public profile – medications section -->
+    <string name="patient_public_medications_add_action">Add medication</string>
+
+    <!-- Doctor deleting a prescription on patient profile -->
+
+    <!-- Doctor creating a prescription -->
+    <string name="dialog_prescription_add_title">Add medication</string>
+    <string name="dialog_prescription_medication_label">Medication</string>
+    <string name="dialog_prescription_dosage_hint">Dosage (e.g. 1 tablet)</string>
+    <string name="dialog_prescription_times_per_day_hint">Times per day (e.g. 2)</string>
+    <string name="dialog_prescription_instructions_hint">Instructions (e.g. after meals)</string>
+    <string name="dialog_prescription_note_hint">Optional note for the patient</string>
+    <string name="medications_loading_catalog">Loading medications catalog…</string>
+    <string name="medications_catalog_empty">No medications are available in the catalog.</string>
+    <string name="medications_catalog_error">Unable to load medications. Please try again.</string>
+    <string name="patient_prescription_create_success">Medication added for this patient.</string>
+    <string name="patient_prescription_create_error">Unable to add medication. Please try again.</string>
+    <!-- Doctor medications section on patient public profile -->
+    <string name="patient_public_medications_title">Medications</string>
+    <string name="patient_public_medications_empty">No active medications for this patient.</string>
+    <string name="patient_public_medications_add_label">Add medication</string>
+
+    <!-- Doctor create prescription dialog -->
+    <string name="dialog_add_prescription_title">New prescription</string>
+    <string name="dialog_add_prescription_dates_label">Dates</string>
+    <string name="dialog_add_prescription_start_date_hint">Start date (yyyy-MM-dd)</string>
+    <string name="dialog_add_prescription_end_date_hint">End date (optional)</string>
+
+    <string name="dialog_add_prescription_note_label">Note</string>
+    <string name="dialog_add_prescription_note_hint">Optional note for this prescription</string>
+
+    <string name="dialog_add_prescription_medication_section_label">Medication</string>
+    <string name="dialog_add_prescription_medication_label">Medication</string>
+    <string name="dialog_add_prescription_dosage_label">Dosage</string>
+    <string name="dialog_add_prescription_dosage_hint">e.g. 500 mg, 1 tablet</string>
+    <string name="dialog_add_prescription_times_label">Times per day</string>
+    <string name="dialog_add_prescription_times_hint">e.g. 2</string>
+    <string name="dialog_add_prescription_instructions_label">Instructions</string>
+    <string name="dialog_add_prescription_instructions_hint">e.g. After meals</string>
+    <string name="dialog_add_prescription_save">Save</string>
+
+    <!-- Doctor create prescription validations + errors -->
+    <string name="patient_medication_add_error_catalog">Unable to load medications. Please try again later.</string>
+    <string name="dialog_add_prescription_validation_medication">Please select a medication.</string>
+    <string name="dialog_add_prescription_validation_dosage">Please enter a dosage.</string>
+    <string name="dialog_add_prescription_validation_times">Please enter how many times per day.</string>
+    <string name="dialog_add_prescription_validation_start_date">Please enter a start date.</string>
+    <string name="dialog_add_prescription_create_success">Prescription created.</string>
+    <string name="dialog_add_prescription_create_error">Could not create prescription. Please try again.</string>
+    <!-- Patient medications screen -->
+    <string name="patient_medications_title">My medications</string>
+    <string name="patient_medications_subtitle">Medications currently prescribed for you.</string>
+    <string name="patient_medications_empty">No active medications at the moment.</string>
+    <string name="patient_medications_error">Could not load your medications. Please try again.</string>
+
+    <!-- Patient medication item -->
+    <string name="patient_medications_doctor_label">Prescribed by %1$s</string>
+    <string name="patient_medications_reminder_label">Reminder</string>
+    <string name="patient_medications_reminder_updated">Reminder updated</string>
+    <string name="patient_medications_reminder_error">Could not update reminder. Please try again.</string>
+    <string name="patient_medications_dates_range_format">%1$s \u2192 %2$s</string>
+    <string name="patient_medications_dosage_times_format">%1$s \u00b7 %2$s</string>
+
+    <plurals name="patient_medications_times_per_day">
+        <item quantity="one">%d time per day</item>
+        <item quantity="other">%d times per day</item>
+    </plurals>
+    <!-- Patient medications screen -->
+    <string name="patient_medications_error_generic">Unable to load your medications. Please try again later.</string>
+
+    <!-- Reminder toggle -->
+    <string name="patient_medication_reminder_label">Reminder</string>
+    <string name="patient_medications_update_reminder_success">Reminder updated</string>
+    <string name="patient_medications_update_reminder_error">Could not update reminder</string>
+   <string name="patient_medications_load_error">Unable to load your medications. Please try again.</string>
+    <string name="patient_medications_not_available">
+    Medications are not available for this account.
+</string>
+
+    <string name="home_bottom_appointments_coming_soon">
+    Appointments will be available soon.
+</string>
+
+    <string name="home_bottom_history_coming_soon">
+    History will be available soon.
+</string>
+    <string name="dialog_add_prescription_medication_hint">Type to search medication</string>
+    <string name="dialog_add_prescription_add_line">Add another medication</string>
+    <string name="dialog_add_prescription_line_incomplete">Please fill medication, dosage and times per day for each line, or leave it completely empty.</string>
+    <string name="dialog_add_prescription_no_lines">Please add at least one medication to this prescription.</string>
+    <string name="dialog_add_prescription_max_lines">You can add up to 5 medications per prescription.</string>
+    <string name="patient_medication_past_marker"> (past)</string>
+    <string name="patient_medications_section_active">Active medications</string>
+    <string name="patient_medications_section_past">Past medications</string>
+    <!-- Medication notification channel -->
+    <string name="medication_notification_channel_name">Medication reminders</string>
+    <string name="medication_notification_channel_description">
+    Reminders to take your medications on time.
+</string>
+    <string name="medication_reminder_title">Time to take %1$s</string>
+    <string name="medication_reminder_body">Please take your medication as prescribed.</string>
+
+    <!-- Notification content -->
+    <string name="medication_notification_title">Medication reminder</string>
+    <string name="medication_notification_body">Time to take %1$s</string>
+    <string name="medication_notification_body_with_dosage">
+    Time to take %1$s (%2$s)
+</string>
+    <string name="medication_notification_body_generic">
+    it is time to take your medication.
+</string>
+    <string name="patient_medication_reminder_time_format">Reminder at %1$s</string>
+
+
+    <!-- Reminder time selection UX -->
+    <string name="patient_medications_update_reminder_cancelled">
+    Reminder not enabled (no time selected).
+</string>
+    <string name="patient_medications_update_reminder_disabled">
+    Reminder disabled.
+</string>
+    <string name="doctor_office_edit_coming_soon">Editing your weekly schedule is coming next.</string>
+
+    <string name="dialog_add_prescription_times_per_day_hint">Times per day</string>
+    <string name="doctor_office_schedule_title">My weekly schedule</string>
+    <string name="doctor_office_schedule_subtitle">These hours define when patients can book appointments with you.</string>
+    <string name="doctor_office_empty_action">Set my schedule</string>
+    <string name="doctor_office_days_title">Weekly overview</string>
+    <string name="doctor_office_day_monday">Monday</string>
+    <string name="doctor_office_day_tuesday">Tuesday</string>
+    <string name="doctor_office_day_wednesday">Wednesday</string>
+    <string name="doctor_office_day_thursday">Thursday</string>
+    <string name="doctor_office_day_friday">Friday</string>
+    <string name="doctor_office_day_saturday">Saturday</string>
+    <string name="doctor_office_day_sunday">Sunday</string>
+    <!-- Doctor office / schedule -->
+    <string name="doctor_office_title">Your office hours</string>
+    <string name="doctor_office_subtitle">Control when patients can book appointments with you.</string>
+    <string name="doctor_office_edit_cta">Edit weekly schedule</string>
+    <string name="doctor_office_empty_title">No office hours yet</string>
+    <string name="doctor_office_empty_body">Patients will not be able to book visits until you define at least one working slot.</string>
+    <string name="doctor_office_days_section_title">Weekly overview</string>
+    <string name="doctor_office_day_off">Day off</string>
+    <string name="doctor_office_day_mon">Monday</string>
+    <string name="doctor_office_day_tue">Tuesday</string>
+    <string name="doctor_office_day_wed">Wednesday</string>
+    <string name="doctor_office_day_thu">Thursday</string>
+    <string name="doctor_office_day_fri">Friday</string>
+    <string name="doctor_office_day_sat">Saturday</string>
+    <string name="doctor_office_day_sun">Sunday</string>
+    <string name="doctor_office_schedule_load_error">Unable to load your schedule. Please try again.</string>
+    <string name="doctor_office_doctor_only">Only doctors can access the office schedule.</string>
+    <string name="doctor_office_schedule_section_title">Weekly schedule</string>
+    <string name="doctor_office_schedule_section_subtitle">These are the times when patients can book appointments.</string>
+    <string name="doctor_office_edit_schedule">Edit weekly schedule</string>
+
+    <string name="doctor_office_edit_title">Edit weekly schedule</string>
+    <string name="doctor_office_edit_info">Adjust your weekly working hours. Patients will only see available times inside these slots.</string>
+    <string name="doctor_office_save">Save</string>
+    <string name="doctor_office_cancel">Cancel</string>
+    <!-- Doctor schedule edit: small UX hint -->
+    <string name="doctor_office_edit_toggle_hint">
+        Tap a day to quickly turn it on or off. Saving will update your availability.
+    </string>
+    <!-- Doctor office / schedule shifts -->
+    <string-array name="doctor_office_shift_options">
+        <item>Day off</item>
+        <item>Morning (08:00–13:00)</item>
+        <item>Afternoon (14:00–18:00)</item>
+        <item>Full day (08:00–18:00)</item>
+    </string-array>
+
+
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="doctor_office_schedule_empty">You currently have no active working hours.</string>
+
+    <string name="doctor_office_label_monday">Monday</string>
+    <string name="doctor_office_label_tuesday">Tuesday</string>
+    <string name="doctor_office_label_wednesday">Wednesday</string>
+    <string name="doctor_office_label_thursday">Thursday</string>
+    <string name="doctor_office_label_friday">Friday</string>
+    <string name="doctor_office_label_saturday">Saturday</string>
+    <string name="doctor_office_label_sunday">Sunday</string>
+    <string name="doctor_schedule_edit_title">Edit weekly schedule</string>
+    <string name="doctor_schedule_edit_subtitle">Choose your working hours for each day.</string>
+
+    <string name="doctor_schedule_shift_off">Off</string>
+    <string name="doctor_schedule_shift_morning">Morning (08:00 - 13:00)</string>
+    <string name="doctor_schedule_shift_afternoon">Afternoon (14:00 - 19:00)</string>
+    <string name="doctor_schedule_shift_full_day">All day (08:00 - 19:00)</string>
+    <!-- Doctor booking bottom sheet -->
+    <string name="doctor_book_title">Book appointment</string>
+    <string name="doctor_book_choose_time_title">Choose a time this week</string>
+    <string name="doctor_book_reason_hint">Reason for visit (optional)</string>
+    <string name="doctor_book_teleconsultation_label">Teleconsultation</string>
+    <string name="doctor_book_confirm">Confirm appointment</string>
+    <string name="doctor_book_no_slots_day">No available slots for this day.</string>
+    <string name="doctor_book_error_calendar_generic">Could not load available times. Please try again.</string>
+    <string name="doctor_book_error_create_generic">Could not book this appointment. Please try again.</string>
+    <string name="doctor_book_success">Appointment booked successfully.</string>
+    <!-- Patient appointments -->
+    <string name="patient_appointments_title">My appointments</string>
+    <string name="patient_appointments_subtitle">Manage your upcoming and past visits.</string>
+    <string name="patient_appointments_empty">You do not have any appointments yet.</string>
+
+    <string name="patient_appointments_tab_upcoming">Upcoming</string>
+    <string name="patient_appointments_tab_past">Past</string>
+
+    <string name="appointment_status_prefix">Status: %1$s</string>
+    <string name="appointment_teleconsultation_badge">Teleconsultation</string>
+    <string name="appointment_in_person_badge">In person</string>
+
+    <string name="appointment_cancel">Cancel appointment</string>
+    <string name="appointment_cancel_confirm_title">Cancel appointment</string>
+    <string name="appointment_cancel_confirm_message">Do you want to cancel this appointment?</string>
+    <string name="appointment_cancel_success">Appointment cancelled.</string>
+    <string name="appointment_cancel_error">Could not cancel the appointment. Please try again.</string>
+    <string name="appointment_list_error_generic">Could not load your appointments. Please try again.</string>
+    <!-- Doctor appointments -->
+    <string name="doctor_appointments_title">My schedule</string>
+    <string name="doctor_appointments_subtitle">Overview of today and upcoming appointments.</string>
+    <string name="doctor_appointments_empty">No appointments in this section.</string>
+    <string name="doctor_appointments_patient_label">Patient</string>
+    <string name="doctor_appointments_error_generic">Could not load your appointments. Please try again.</string>
+    <string name="appointment_status_completed">Completed</string>
+    <string name="appointment_status_unknown">Unknown</string>
+    <string name="appointment_teleconsultation_label">Teleconsultation</string>
+    <string name="patient_appointments_error_generic">
+    Could not load your appointments. Please try again.
+</string>
+    <string name="home_doctor_my_appointments">My appointments</string>
+    <string name="doctor_home_my_appointments_cta">Consult my appointments</string>
+    <string name="doctor_appointments_action_too_late">
+    This appointment time has already passed. You cannot change its status.
+</string>
+    <string name="doctor_appointments_action_update_error">
+    Could not update appointment status. Please try again.
+</string>
+    <string name="doctor_appointments_action_update_success">
+    Appointment updated.
+</string>
+    <string name="doctor_home_appointments_cta">Consult my appointments</string>
+    <string name="doctor_book_select_slot_first">
+        Please select a time slot first.
+    </string>
+
+    <string name="doctor_appointment_action_accept">Accept</string>
+    <string name="doctor_appointment_action_reject">Reject</string>
+    <string name="app_name">docs</string>
+
+    <string name="doctor_appointments_action_accept_error">Failed to accept appointment.</string>
+
+
+    <string name="doctor_appointments_action_not_pending">
+        Only pending appointments can be updated.
+    </string>
+    <!-- Appointment status / mode (shared) -->
+    <string name="doctor_appointments_button_accept">Accept</string>
+    <string name="doctor_appointments_button_reject">Reject</string>
+
+    <string name="appointment_status_pending">Pending</string>
+    <string name="appointment_status_accepted">Accepted</string>
+    <string name="appointment_status_rejected">Rejected</string>
+
+
+    <string name="doctor_appointments_action_reject_error">Failed to reject appointment.</string>
+
+    <string name="doctor_appointments_tab_today">Today</string>
+    <string name="doctor_appointments_tab_upcoming">Upcoming</string>
+    <string name="doctor_appointments_tab_past">Past</string>
+    <string name="doctor_appointments_action_accept">Accept</string>
+    <string name="doctor_appointments_action_reject">Reject</string>
+
+    <string name="doctor_appointments_action_accept_success">Appointment accepted</string>
+    <string name="doctor_appointments_action_reject_success">Appointment rejected</string>
+    <string name="doctor_appointments_overview_title_today">Today · %1$s</string>
+    <string name="doctor_appointments_pick_day">Pick a day</string>
+    <string name="doctor_appointments_date_picker_title">Select a day</string>
+    <!-- Doctor appointments overview header -->
+    <string name="doctor_appointments_overview_title_selected">Appointments · %1$s</string>
+    <string name="doctor_appointments_overview_title_upcoming">Upcoming appointments</string>
+    <string name="doctor_appointments_overview_title_past">Past appointments</string>
+
+    <string name="doctor_appointments_action_error">Error updating appointment</string>
+    <string name="doctor_appointments_overview_today">Today · %1$s</string>
+    <string name="doctor_appointments_overview_upcoming">Upcoming appointments</string>
+    <string name="doctor_appointments_overview_past">Past appointments</string>
+    <!-- Doctor appointments: select specific day -->
+    <string name="doctor_appointments_date_filter_label_default">Jump to specific day</string>
+    <string name="doctor_appointments_date_filter_label_active">Clear date filter</string>
+    <string name="doctor_appointments_date_filter_picker_title">Select a day</string>
+    <!-- Doctor appointments: date filter & overview -->
+    <string name="doctor_appointments_pick_date">Choose date</string>
+
+    <string name="doctor_appointments_overview_counts">Today: %1$d · Upcoming: %2$d · Past: %3$d</string>
+    <string name="doctor_appointments_overview_hint">
+    Tap the date above to choose a day
+</string>
+    <string name="doctor_appointments_filter_clear">
+    Clear
+</string>
+
+    <string name="profile_dob_helper">Tap to pick your birth date</string>
+    <string name="profile_height_helper">Optional, used to calculate BMI</string>
+    <string name="profile_weight_helper">Optional, used to calculate BMI</string>
+    <string name="profile_notes_helper">Allergies, chronic diseases, medications…</string>
+
+    <string name="profile_email_label">Email</string>
+    <string name="profile_phone_label">Phone</string>
+    <string name="profile_role_label">Role</string>
+    <string name="profile_error_invalid_dob">Please enter a valid date of birth (past date, format yyyy-MM-dd).</string>
+
+    <string name="history_detail_title_fallback">History item</string>
+    <string name="history_details_label">Details</string>
+    <string name="history_details_none">No additional details for this event.</string>
+    <string name="history_details_close">Close</string>
+
+    <string name="history_title">History</string>
+    <string name="history_subtitle">Your recent activity and updates.</string>
+
+    <string name="history_empty_title">No history yet.\nYour activity will appear here.</string>
+
+    <string name="history_error_loading">Unable to load your history. Please try again.</string>
+    <string name="history_default_click_message">No additional details for this item.</string>
+
+    <string name="history_time_today">Today \u00b7 %1$s</string>
+    <string name="history_time_yesterday">Yesterday \u00b7 %1$s</string>
+    <string name="history_time_date_time">%1$s \u00b7 %2$s</string>
+
+
+
+    <string name="home_next_appointment_today">Today • %1$s</string>
+    <string name="home_next_appointment_date_time">%1$s • %2$s</string>
+    <string name="notifications_default_title">Notification</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">No notifications yet.</string>
+    <string name="notifications_error_generic">Failed to load notifications.</string>
+    <string name="notifications_error_mark_read">Failed to update notification status.</string>
+
+    <!-- If you haven't added this earlier for the "in past" restriction -->
+
+    <!-- Doctor appointments: selected-day header -->
+    <string name="doctor_appointments_overview_selected">Selected · %1$s</string>
+    <string name="doctor_appointments_overview_selected_counts">Selected day: %1$d appointment(s)</string>
+    <!-- Doctor appointments: date filtering / overview -->
+    <string name="doctor_appointments_overview_title_default">Today · %1$s</string>
+    <string name="doctor_appointments_clear_filter">Clear date filter</string>
+    <string name="doctor_appointments_action_in_past">You can NOT change a past appointment.</string>
+    <string name="doctor_appointments_pick_date_label">Choose date</string>
+    <string name="doctor_appointments_clear_filter_label">Clear</string>
+    <string name="home_next_appointment_today_label">Today · %1$s</string>
+    <string name="doctor_appointments_pick_date_chip">Pick a date 📅</string>
+
+    <string name="doctor_appointments_overview_filtered_unknown_date">selected day</string>
+    <string name="doctor_appointments_overview_filtered_title">%1$s</string>
+    <string name="doctor_appointments_overview_filtered_count">%1$d appointments</string>
+
+    <string name="doctor_appointments_empty_filtered">No appointments on this day.</string>
+
+    <string name="doctor_appointment_detail_title">Appointment details</string>
+    <string name="doctor_appointment_detail_view_profile">View patient profile</string>
+    <!-- User history screen -->
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_appointments">Appointments</string>
+    <string name="history_filter_medications">Medications</string>
+    <string name="history_filter_indicators">Indicators</string>
+    <string name="history_filter_profile">Profile</string>
+    <string name="history_filter_other">Other</string>
+    <!-- Validation for base user info -->
+    <string name="profile_error_invalid_phone">Please enter a valid phone number.</string>
+
+    <!-- Patient profile sections -->
+    <string name="profile_section_personal_info">Personal information</string>
+    <string name="profile_section_contact">Contact details</string>
+    <string name="profile_section_lifestyle">Lifestyle &amp; notes</string>
+
+    <!-- Patient profile helpers -->
+    <string name="profile_gender_helper">Optional. Choose how you identify.</string>
+    <string name="profile_blood_type_helper">If you do not know it, you can leave this empty.</string>
+    <string name="profile_marital_helper">Optional. This helps your doctor understand your context.</string>
+
+    <!-- Bottom sheet details -->
+    <string name="history_detail_title">Activity details</string>
+    <string name="history_detail_details_label">Extra details</string>
+    <string name="history_detail_close">Close</string>
+    <string name="profile_patient_blood_type_not_set">
+    Blood type not set
+</string>
+    <string name="profile_error_invalid_gender">
+    Please select a valid gender.
+</string>
+
+    <string name="profile_error_invalid_blood_type">
+    Please select a valid blood type.
+</string>
+
+    <string name="profile_error_invalid_marital_status">
+    Please select a valid marital status.
+</string>
+
+    <string name="profile_doctor_empty_message">
+    Your doctor profile is not completed yet. Tap "Edit profile" to fill in your professional details.
+</string>
+
+    <string name="profile_patient_empty_message">
+    Your health profile is empty. Tap "Edit profile" to add important information.
+</string>
+    <string name="profile_change_photo">Change photo</string>
+
+    <string name="profile_doctor_section_title">Doctor profile</string>
+
+    <string name="profile_patient_section_health">Health profile</string>
+
+    <!-- Patient profile: placeholders for missing details -->
+    <string name="profile_patient_identity_not_set">Basic details not set</string>
+    <string name="profile_patient_location_not_set">Location not set</string>
+    <string name="profile_patient_marital_not_set">Marital status not set</string>
+    <string name="profile_doctor_complete_profile">Complete my doctor profile</string>
+    <string name="profile_patient_complete_profile">Complete my health profile</string>
+    <!-- profile_country_tunisia already added above -->
+
+    <!-- City validation (used in doctor + patient edit screens) -->
+    <string name="profile_edit_section_base_info">Base information</string>
+    <string name="profile_edit_section_practice_location">Practice location</string>
+    <string name="profile_edit_section_professional">Professional details</string>
+    <string name="profile_edit_name_helper">Edit name &amp; email from base info.</string>
+    <string name="profile_edit_phone_helper">Phone number comes from your base info.</string>
+    <string name="profile_edit_clinic_helper">Clinic name, building, floor (optional).</string>
+    <string name="profile_edit_city_helper_tn">Choose a city in Tunisia.</string>
+    <string name="profile_edit_bio_helper">Short professional summary, visible to patients.</string>
+    <string name="profile_edit_fee_helper">Typical range: 30–150 TND.</string>
+    <string name="profile_error_invalid_city">Please choose a valid city from the list.</string>
+    <string name="profile_country_tunisia">Tunisia</string>
+    <string name="profile_patient_section_personal">Personal information</string>
+    <string name="profile_patient_section_vitals">Vitals</string>
+    <string name="profile_patient_section_address">Address</string>
+    <string name="profile_patient_section_lifestyle">Lifestyle</string>
+    <string name="profile_city_helper_tn">Choose your city in Tunisia.</string>
+
+    <!-- Base user info: first name required -->
+    <string name="profile_error_firstname_required">First name is required.</string>
+    <string name="user_base_info_edit_subtitle">
+    Update your basic account information used across the app.
+</string>
+    <string name="doctor_public_card_content">Doctor information</string>
+
+    <string name="user_base_info_email_helper">
+    This email is used for login and important notifications.
+</string>
+
+    <string name="user_base_info_phone_helper">
+    Optional but recommended for appointment reminders.
+</string>
+    <string name="profile_edit_fee_chip_30">30 TND</string>
+    <string name="profile_edit_fee_chip_50">50 TND</string>
+    <string name="profile_edit_fee_chip_70">70 TND</string>
+    <string name="profile_edit_fee_chip_100">100 TND</string>
+
+</resources>
+
+

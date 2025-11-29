@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Standard human blood groups -->
+    <string-array name="profile_blood_types">
+        <item>O-</item>
+        <item>O+</item>
+        <item>A-</item>
+        <item>A+</item>
+        <item>B-</item>
+        <item>B+</item>
+        <item>AB-</item>
+        <item>AB+</item>
+    </string-array>
+
+    <!-- Display values for gender; backend accepts these as plain strings -->
+    <string-array name="profile_genders">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+        <item>Prefer not to say</item>
+    </string-array>
+
+    <!-- Display values for marital status -->
+    <string-array name="profile_marital_statuses">
+        <item>Single</item>
+        <item>Married</item>
+        <item>Divorced</item>
+        <item>Widowed</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="profile_tunisia_cities">
+        <item>Tunis</item>
+        <item>Ariana</item>
+        <item>Ben Arous</item>
+        <item>Manouba</item>
+        <item>Nabeul</item>
+        <item>Bizerte</item>
+        <item>Zaghouan</item>
+        <item>Beja</item>
+        <item>Jendouba</item>
+        <item>Kef</item>
+        <item>Siliana</item>
+        <item>Kairouan</item>
+        <item>Kasserine</item>
+        <item>Sidi Bouzid</item>
+        <item>Sousse</item>
+        <item>Monastir</item>
+        <item>Mahdia</item>
+        <item>Sfax</item>
+        <item>Gafsa</item>
+        <item>Tozeur</item>
+        <item>Kebili</item>
+        <item>Gabes</item>
+        <item>Medenine</item>
+        <item>Tataouine</item>
+    </string-array>
+
+
+</resources>
